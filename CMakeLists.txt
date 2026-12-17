@@ -12,7 +12,7 @@ option(TEMPSHARE_SANITIZERS "Enable AddressSanitizer and UndefinedBehaviorSaniti
 
 FetchContent_Declare(aino
     GIT_REPOSITORY https://github.com/sudoevolve/aino.git
-    GIT_TAG 74d86d49b8c8848d5a8b3b9c75f917a23795d247
+    GIT_TAG 1e110af7819b7f7d10cdd7ef9ca2bb1df329764e
     SOURCE_SUBDIR tempshare-unused)
 FetchContent_Declare(httplib
     GIT_REPOSITORY https://github.com/yhirose/cpp-httplib.git
